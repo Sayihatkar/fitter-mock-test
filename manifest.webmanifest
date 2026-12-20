@@ -1,0 +1,17 @@
+{
+  "name": "Fitter Mock Test",
+  "short_name": "Fitter Test",
+  "description": "Free unofficial ITI Fitter practice test in Marathi and English.",
+  "lang": "mr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1d3a5c",
+  "theme_color": "#1d3a5c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
